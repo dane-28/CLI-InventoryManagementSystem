@@ -1,7 +1,0 @@
-C:\Users\danie\source\repos\MidtermLab\MidtermLab\obj\Debug\MidtermLab.csproj.AssemblyReference.cache
-C:\Users\danie\source\repos\MidtermLab\MidtermLab\obj\Debug\MidtermLab.csproj.CoreCompileInputs.cache
-C:\Users\danie\source\repos\MidtermLab\MidtermLab\bin\Debug\MidtermLab.exe.config
-C:\Users\danie\source\repos\MidtermLab\MidtermLab\bin\Debug\MidtermLab.exe
-C:\Users\danie\source\repos\MidtermLab\MidtermLab\bin\Debug\MidtermLab.pdb
-C:\Users\danie\source\repos\MidtermLab\MidtermLab\obj\Debug\MidtermLab.exe
-C:\Users\danie\source\repos\MidtermLab\MidtermLab\obj\Debug\MidtermLab.pdb
